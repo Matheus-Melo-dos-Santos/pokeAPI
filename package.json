@@ -1,0 +1,23 @@
+{
+  "name": "pokeapi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Matheus-Melo-dos-Santos/pokeAPI.git"
+  },
+  "author": "Matheus Melo",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Matheus-Melo-dos-Santos/pokeAPI/issues"
+  },
+  "homepage": "https://github.com/Matheus-Melo-dos-Santos/pokeAPI#readme",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "type":"module"
+}
