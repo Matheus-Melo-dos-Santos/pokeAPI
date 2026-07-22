@@ -29,4 +29,24 @@ const findPokemon = (lista, nome) => {
     
 }
 
-export {getUrl, getPokemons, findPokemon}
+const addPokemon = (lista, nome, url) => {
+    const indiceDoPokemon = lista.findIndex(pokemon => pokemon.pokemon.name === nome);
+    let novaLista = lista;
+
+    if (indiceDoPokemon == -1) {
+        novaLista.push({
+            "pokemon":{
+                "name": nome,
+                "url" : url
+            }
+        })
+        
+    }
+    else {
+        console.log(`Já existe o Pokemon ${nome} na lista`);
+    }
+
+    return novaLista
+}
+
+export {getUrl, getPokemons, findPokemon, addPokemon}
