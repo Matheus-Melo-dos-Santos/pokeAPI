@@ -1,0 +1,433 @@
+[
+  {
+    pokemon: { name: 'squirtle', url: 'https://pokeapi.co/api/v2/pokemon/7/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'wartortle', url: 'https://pokeapi.co/api/v2/pokemon/8/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'blastoise', url: 'https://pokeapi.co/api/v2/pokemon/9/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'psyduck', url: 'https://pokeapi.co/api/v2/pokemon/54/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'golduck', url: 'https://pokeapi.co/api/v2/pokemon/55/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'poliwag', url: 'https://pokeapi.co/api/v2/pokemon/60/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'poliwhirl', url: 'https://pokeapi.co/api/v2/pokemon/61/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'poliwrath', url: 'https://pokeapi.co/api/v2/pokemon/62/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'tentacool', url: 'https://pokeapi.co/api/v2/pokemon/72/' },
+    slot: 1
+  },
+  {
+    pokemon: {
+      name: 'tentacruel',
+      url: 'https://pokeapi.co/api/v2/pokemon/73/'
+    },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'slowpoke', url: 'https://pokeapi.co/api/v2/pokemon/79/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'slowbro', url: 'https://pokeapi.co/api/v2/pokemon/80/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'seel', url: 'https://pokeapi.co/api/v2/pokemon/86/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'dewgong', url: 'https://pokeapi.co/api/v2/pokemon/87/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'shellder', url: 'https://pokeapi.co/api/v2/pokemon/90/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'cloyster', url: 'https://pokeapi.co/api/v2/pokemon/91/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'krabby', url: 'https://pokeapi.co/api/v2/pokemon/98/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'kingler', url: 'https://pokeapi.co/api/v2/pokemon/99/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'horsea', url: 'https://pokeapi.co/api/v2/pokemon/116/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'seadra', url: 'https://pokeapi.co/api/v2/pokemon/117/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'goldeen', url: 'https://pokeapi.co/api/v2/pokemon/118/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'seaking', url: 'https://pokeapi.co/api/v2/pokemon/119/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'staryu', url: 'https://pokeapi.co/api/v2/pokemon/120/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'starmie', url: 'https://pokeapi.co/api/v2/pokemon/121/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'magikarp', url: 'https://pokeapi.co/api/v2/pokemon/129/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'gyarados', url: 'https://pokeapi.co/api/v2/pokemon/130/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'lapras', url: 'https://pokeapi.co/api/v2/pokemon/131/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'vaporeon', url: 'https://pokeapi.co/api/v2/pokemon/134/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'omanyte', url: 'https://pokeapi.co/api/v2/pokemon/138/' },
+    slot: 2
+  },
+  {
+    pokemon: { name: 'omastar', url: 'https://pokeapi.co/api/v2/pokemon/139/' },
+    slot: 2
+  },
+  {
+    pokemon: { name: 'kabuto', url: 'https://pokeapi.co/api/v2/pokemon/140/' },
+    slot: 2
+  },
+  {
+    pokemon: { name: 'kabutops', url: 'https://pokeapi.co/api/v2/pokemon/141/' },
+    slot: 2
+  },
+  {
+    pokemon: { name: 'totodile', url: 'https://pokeapi.co/api/v2/pokemon/158/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'croconaw', url: 'https://pokeapi.co/api/v2/pokemon/159/' },
+    slot: 1
+  },
+  {
+    pokemon: {
+      name: 'feraligatr',
+      url: 'https://pokeapi.co/api/v2/pokemon/160/'
+    },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'chinchou', url: 'https://pokeapi.co/api/v2/pokemon/170/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'lanturn', url: 'https://pokeapi.co/api/v2/pokemon/171/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'marill', url: 'https://pokeapi.co/api/v2/pokemon/183/' },
+    slot: 1
+  },
+  {
+    pokemon: {
+      name: 'azumarill',
+      url: 'https://pokeapi.co/api/v2/pokemon/184/'
+    },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'politoed', url: 'https://pokeapi.co/api/v2/pokemon/186/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'wooper', url: 'https://pokeapi.co/api/v2/pokemon/194/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'quagsire', url: 'https://pokeapi.co/api/v2/pokemon/195/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'slowking', url: 'https://pokeapi.co/api/v2/pokemon/199/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'qwilfish', url: 'https://pokeapi.co/api/v2/pokemon/211/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'corsola', url: 'https://pokeapi.co/api/v2/pokemon/222/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'remoraid', url: 'https://pokeapi.co/api/v2/pokemon/223/' },
+    slot: 1
+  },
+  {
+    pokemon: {
+      name: 'octillery',
+      url: 'https://pokeapi.co/api/v2/pokemon/224/'
+    },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'mantine', url: 'https://pokeapi.co/api/v2/pokemon/226/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'kingdra', url: 'https://pokeapi.co/api/v2/pokemon/230/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'suicune', url: 'https://pokeapi.co/api/v2/pokemon/245/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'mudkip', url: 'https://pokeapi.co/api/v2/pokemon/258/' },
+    slot: 1
+  },
+  {
+    pokemon: {
+      name: 'marshtomp',
+      url: 'https://pokeapi.co/api/v2/pokemon/259/'
+    },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'swampert', url: 'https://pokeapi.co/api/v2/pokemon/260/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'lotad', url: 'https://pokeapi.co/api/v2/pokemon/270/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'lombre', url: 'https://pokeapi.co/api/v2/pokemon/271/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'ludicolo', url: 'https://pokeapi.co/api/v2/pokemon/272/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'wingull', url: 'https://pokeapi.co/api/v2/pokemon/278/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'pelipper', url: 'https://pokeapi.co/api/v2/pokemon/279/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'surskit', url: 'https://pokeapi.co/api/v2/pokemon/283/' },
+    slot: 2
+  },
+  {
+    pokemon: { name: 'carvanha', url: 'https://pokeapi.co/api/v2/pokemon/318/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'sharpedo', url: 'https://pokeapi.co/api/v2/pokemon/319/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'wailmer', url: 'https://pokeapi.co/api/v2/pokemon/320/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'wailord', url: 'https://pokeapi.co/api/v2/pokemon/321/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'barboach', url: 'https://pokeapi.co/api/v2/pokemon/339/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'whiscash', url: 'https://pokeapi.co/api/v2/pokemon/340/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'corphish', url: 'https://pokeapi.co/api/v2/pokemon/341/' },
+    slot: 1
+  },
+  {
+    pokemon: {
+      name: 'crawdaunt',
+      url: 'https://pokeapi.co/api/v2/pokemon/342/'
+    },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'feebas', url: 'https://pokeapi.co/api/v2/pokemon/349/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'milotic', url: 'https://pokeapi.co/api/v2/pokemon/350/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'spheal', url: 'https://pokeapi.co/api/v2/pokemon/363/' },
+    slot: 2
+  },
+  {
+    pokemon: { name: 'sealeo', url: 'https://pokeapi.co/api/v2/pokemon/364/' },
+    slot: 2
+  },
+  {
+    pokemon: { name: 'walrein', url: 'https://pokeapi.co/api/v2/pokemon/365/' },
+    slot: 2
+  },
+  {
+    pokemon: { name: 'clamperl', url: 'https://pokeapi.co/api/v2/pokemon/366/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'huntail', url: 'https://pokeapi.co/api/v2/pokemon/367/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'gorebyss', url: 'https://pokeapi.co/api/v2/pokemon/368/' },
+    slot: 1
+  },
+  {
+    pokemon: {
+      name: 'relicanth',
+      url: 'https://pokeapi.co/api/v2/pokemon/369/'
+    },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'luvdisc', url: 'https://pokeapi.co/api/v2/pokemon/370/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'kyogre', url: 'https://pokeapi.co/api/v2/pokemon/382/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'piplup', url: 'https://pokeapi.co/api/v2/pokemon/393/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'prinplup', url: 'https://pokeapi.co/api/v2/pokemon/394/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'empoleon', url: 'https://pokeapi.co/api/v2/pokemon/395/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'bibarel', url: 'https://pokeapi.co/api/v2/pokemon/400/' },
+    slot: 2
+  },
+  {
+    pokemon: { name: 'buizel', url: 'https://pokeapi.co/api/v2/pokemon/418/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'floatzel', url: 'https://pokeapi.co/api/v2/pokemon/419/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'shellos', url: 'https://pokeapi.co/api/v2/pokemon/422/' },
+    slot: 1
+  },
+  {
+    pokemon: {
+      name: 'gastrodon',
+      url: 'https://pokeapi.co/api/v2/pokemon/423/'
+    },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'finneon', url: 'https://pokeapi.co/api/v2/pokemon/456/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'lumineon', url: 'https://pokeapi.co/api/v2/pokemon/457/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'mantyke', url: 'https://pokeapi.co/api/v2/pokemon/458/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'palkia', url: 'https://pokeapi.co/api/v2/pokemon/484/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'phione', url: 'https://pokeapi.co/api/v2/pokemon/489/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'manaphy', url: 'https://pokeapi.co/api/v2/pokemon/490/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'oshawott', url: 'https://pokeapi.co/api/v2/pokemon/501/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'dewott', url: 'https://pokeapi.co/api/v2/pokemon/502/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'samurott', url: 'https://pokeapi.co/api/v2/pokemon/503/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'panpour', url: 'https://pokeapi.co/api/v2/pokemon/515/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'simipour', url: 'https://pokeapi.co/api/v2/pokemon/516/' },
+    slot: 1
+  },
+  {
+    pokemon: { name: 'tympole', url: 'https://pokeapi.co/api/v2/pokemon/535/' },
+    slot: 1
+  },
+  {
+    pokemon: {
+      name: 'palpitoad',
+      url: 'https://pokeapi.co/api/v2/pokemon/536/'
+    },
+    slot: 1
+  },
+  {
+    pokemon: {
+      name: 'seismitoad',
+      url: 'https://pokeapi.co/api/v2/pokemon/537/'
+    },
+    slot: 1
+  },
+  ... 93 more items
+]
