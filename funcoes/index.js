@@ -101,6 +101,47 @@ const ordenarListaPokemon = (lista, argumento) => {
     return sortedList;
 }
 
+const sortCallback = (a,b) => {
+
+    if(a.pokemon.name <= b.pokemon.name){
+            return (-1);
+        }
+        return 1;
+}
+
+const interseccaoDeLista = (lista1, lista2) => {
+
+    lista1.sort((a,b) => sortCallback(a,b));
+    lista2.sort((a,b) => sortCallback(a,b));
+    let interseccao = [];
+
+    let i = 0, j = 0;
+
+    while(i < lista1.length && j < lista2.length){
+
+        if (lista1[i].pokemon.name == lista2[j].pokemon.name){
+
+            if (interseccao.length > 0){
+                if (interseccao[-1] != lista1[i].pokemon.name){
+                    interseccao.push(lista1[i].pokemon.name);
+                }
+            }else{
+                interseccao.push(lista1[i].pokemon.name);
+            }
+            
+            i += 1;
+            j += 1;
+        }
+        else if (lista1[i].pokemon.name < lista2[j].pokemon.name){
+            i+=1;
+        }else{
+            j +=1;
+        }
+    }
+
+    return interseccao;
+}
+
 export {getUrl, getPokemons, findPokemon, addPokemon, removePokemon, atualizarNomeNaLista,
-        ordenarListaPokemon
+        ordenarListaPokemon, interseccaoDeLista
 }
