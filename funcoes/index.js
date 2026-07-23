@@ -78,4 +78,20 @@ const atualizarNomeNaLista = (lista, nome, novoNome) => {
     return novaLista;
 }
 
-export {getUrl, getPokemons, findPokemon, addPokemon, removePokemon, atualizarNomeNaLista}
+const ordenarListaPokemon = (lista, argumento) => {
+    let sortedList = [];
+
+    if (argumento == "crescente"){
+        sortedList = lista.toSorted((a,b) => {a.pokemon.name < b.pokemon.name});
+    }
+
+    if (argumento == "decrescente"){
+        sortedList = lista.toSorted((a,b) =>{a.pokemon.name > b.pokemon.name});
+    }
+
+    return sortedList;
+}
+
+export {getUrl, getPokemons, findPokemon, addPokemon, removePokemon, atualizarNomeNaLista,
+        ordenarListaPokemon
+}
