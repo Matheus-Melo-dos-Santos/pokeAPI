@@ -80,14 +80,23 @@ const atualizarNomeNaLista = (lista, nome, novoNome) => {
 
 const ordenarListaPokemon = (lista, argumento) => {
     let sortedList = [];
+    let fator = 0;
 
     if (argumento == "crescente"){
-        sortedList = lista.toSorted((a,b) => {a.pokemon.name < b.pokemon.name});
+        fator = 1;
     }
-
     if (argumento == "decrescente"){
-        sortedList = lista.toSorted((a,b) =>{a.pokemon.name > b.pokemon.name});
+        fator = -1;
     }
+    
+    sortedList = lista.sort((a,b) => {
+            
+        if(a.pokemon.name <= b.pokemon.name){
+            return (-1) * fator;
+        }
+        return 1 * fator;
+
+    });
 
     return sortedList;
 }
