@@ -49,4 +49,19 @@ const addPokemon = (lista, nome, url) => {
     return novaLista
 }
 
+const removePokemon = (lista, nome) => {
+    let novaLista = lista;
+    const indiceDoPokemon = lista.findIndex(pokemon => pokemon.pokemon.name === nome);
+
+    if (indiceDoPokemon!= -1){
+        //primeira interpretação
+        // novaLista = [];
+        // novaLista.concat(lista.slice(0, indiceDoPokemon));
+        // novaLista.concat(lista.slice(indiceDoPokemon+1, -1));
+        novaLista.splice(indiceDoPokemon,1);
+    }
+
+    return novaLista;
+}
+
 export {getUrl, getPokemons, findPokemon, addPokemon}
