@@ -142,6 +142,22 @@ const interseccaoDeLista = (lista1, lista2) => {
     return interseccao;
 }
 
+const uniaoDeListas = (lista1, lista2) => {
+    
+    let uniao = [];
+
+    uniao.concat(lista1);
+
+    lista2.forEach(element => {
+        const index = uniao.findIndex(pokemon => pokemon.pokemon.name == element.pokemon.nome);
+        if(index == -1){
+            uniao.push(element);
+        }
+    });
+
+    return uniao.sort((a,b) => sortCallback(a,b));
+}
+
 export {getUrl, getPokemons, findPokemon, addPokemon, removePokemon, atualizarNomeNaLista,
-        ordenarListaPokemon, interseccaoDeLista
+        ordenarListaPokemon, interseccaoDeLista, uniaoDeListas
 }
