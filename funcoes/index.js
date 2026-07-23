@@ -64,4 +64,4 @@ const removePokemon = (lista, nome) => {
     return novaLista;
 }
 
-export {getUrl, getPokemons, findPokemon, addPokemon}
+export {getUrl, getPokemons, findPokemon, addPokemon, removePokemon}
