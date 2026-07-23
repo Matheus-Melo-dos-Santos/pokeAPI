@@ -64,4 +64,18 @@ const removePokemon = (lista, nome) => {
     return novaLista;
 }
 
-export {getUrl, getPokemons, findPokemon, addPokemon, removePokemon}
+const atualizarNomeNaLista = (lista, nome, novoNome) => {
+
+    const indiceDoPokemon = lista.findIndex(pokemon => pokemon.pokemon.name === nome);
+    const novaLista = lista;
+
+    if (indiceDoPokemon != -1){
+        novaLista[indiceDoPokemon].pokemon.name = novoNome;
+    }
+    else {
+        console.log(`Não existe ${nome} na lista`)
+    }
+    return novaLista;
+}
+
+export {getUrl, getPokemons, findPokemon, addPokemon, removePokemon, atualizarNomeNaLista}
