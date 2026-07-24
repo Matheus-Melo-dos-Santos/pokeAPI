@@ -74,3 +74,18 @@ def atualizarNome(lista: list, nome, novoNome):
         print(f'O {nome} não está na lista')
 
     return lista
+
+def ordenarListaPokemon(lista: list, arg: str):
+
+    if arg in  ["crescente", "decrescente"]:
+        reversed = False
+
+        if arg == "decrescente":
+            reversed = True
+
+        lista.sort(key = lambda pkm: pkm['pokemon']['name'], reverse=reversed)
+    
+    else:
+        print(f'argumento {arg} inválido. Tente "crescente" ou "decrescente"')
+
+    return lista
