@@ -44,3 +44,33 @@ def addPokemon(lista: list, nome, url):
         print(f'O Pokemon {nome} já existe na lista')
 
     return novaLista
+
+def rmPokemon(lista:list, nome):
+    indicePkm = -1
+
+    for index, pokemon in enumerate(lista):
+        if pokemon['pokemon']['name'] == nome:
+            indicePkm = index
+            break
+
+    if indicePkm != -1:
+        lista.pop(indicePkm)
+    else:
+        print(f'O Pokemon {nome} já existe na lista')
+
+    return lista
+
+def atualizaNome(lista: list, nome, novoNome):
+    indicePkm = -1
+    
+    for index, pokemon in enumerate(lista):
+        if pokemon['pokemon']['name'] == nome:
+            indicePkm = index
+            break
+
+    if indicePkm != -1:
+        lista[indicePkm]['pokemon']['name'] = novoNome
+    else:
+        print(f'O Pokemon {nome} já existe na lista')
+
+    return lista    
