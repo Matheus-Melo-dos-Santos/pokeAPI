@@ -24,25 +24,23 @@ def findPokemons(lista: list, nome):
         
     return pokeData
 
-# }
+def addPokemon(lista: list, nome, url):
+    indicePkm = -1
+    novaLista = lista[:]
 
-# const addPokemon = (lista, nome, url) => {
-#     const indiceDoPokemon = lista.findIndex(pokemon => pokemon.pokemon.name === nome);
-#     let novaLista = lista;
+    for index, pokemon in enumerate(novaLista):
+        if pokemon['pokemon']['name'] == nome:
+            indicePkm = index
+            break
 
-#     if (indiceDoPokemon == -1) {
-#         novaLista.push({
-#             "pokemon":{
-#                 "name": nome,
-#                 "url" : url
-#             }
-#         })
-        
-#     }
-#     else {
-#         console.log(`Já existe o Pokemon ${nome} na lista`);
-#     }
+    if indicePkm == -1:
+        novaLista.append(dict({
+            "pokemon": {
+                "name": nome,
+                "url": url 
+            }
+        }))
+    else:
+        print(f'O Pokemon {nome} já existe na lista')
 
-#     return novaLista
-# }
-
+    return novaLista
