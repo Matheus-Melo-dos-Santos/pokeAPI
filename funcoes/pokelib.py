@@ -1,12 +1,12 @@
 
 
-def getUrl(key):
+def getUrl(key: str):
     return f'https://pokeapi.co/api/v2/type/{key}'
 
 def getPokemons(data):
     return data['pokemon']
 
-def findPokemons(lista: list, nome):
+def findPokemons(lista: list, nome: str):
     indicePkm = -1
 
     for index, pokemon in enumerate(lista):
@@ -24,7 +24,7 @@ def findPokemons(lista: list, nome):
         
     return pokeData
 
-def addPokemon(lista: list, nome, url):
+def addPokemon(lista: list, nome: str, url: str):
     indicePkm = -1
     novaLista = lista[:]
 
@@ -45,7 +45,7 @@ def addPokemon(lista: list, nome, url):
 
     return novaLista
 
-def rmPokemon(lista: list, nome):
+def rmPokemon(lista: list, nome: str):
     indicePkm = -1
     
     for index, pokemon in enumerate(lista):
@@ -60,7 +60,7 @@ def rmPokemon(lista: list, nome):
 
     return lista
 
-def atualizarNome(lista: list, nome, novoNome):
+def atualizarNome(lista: list, nome: str, novoNome: str):
     indicePkm = -1
     
     for index, pokemon in enumerate(lista):
@@ -89,3 +89,12 @@ def ordenarListaPokemon(lista: list, arg: str):
         print(f'argumento {arg} inválido. Tente "crescente" ou "decrescente"')
 
     return lista
+
+def interseccaoDeListasPkm(lista1: list, lista2: list):
+
+    interseccao = []
+    for pkm in lista1:
+        if findPokemons(lista2, pkm['pokemon']['name']):
+            interseccao.append(pkm)
+    
+    return interseccao
