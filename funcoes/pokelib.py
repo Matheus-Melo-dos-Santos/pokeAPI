@@ -98,3 +98,12 @@ def interseccaoDeListasPkm(lista1: list, lista2: list):
             interseccao.append(pkm)
     
     return interseccao
+
+def uniaoDeListasPkm(lista1: list, lista2: list):
+    uniao = lista1[:]
+
+    for pkm in lista2:
+        if not findPokemons(lista1, pkm['pokemon']['name']):
+            uniao.append(pkm)
+            
+    return uniao
