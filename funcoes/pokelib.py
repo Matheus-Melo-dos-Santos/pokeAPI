@@ -59,3 +59,18 @@ def rmPokemon(lista: list, nome):
         print(f'O {nome} não está na lista')
 
     return lista
+
+def atualizarNome(lista: list, nome, novoNome):
+    indicePkm = -1
+    
+    for index, pokemon in enumerate(lista):
+        if pokemon['pokemon']['name'] == nome:
+            indicePkm = index
+            break
+
+    if (indicePkm != -1):
+        lista[indicePkm]['pokemon']['name'] = novoNome
+    else:
+        print(f'O {nome} não está na lista')
+
+    return lista
